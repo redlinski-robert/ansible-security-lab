@@ -7,7 +7,7 @@ PLAYBOOK_DIR="${ROOT_DIR}/playbooks"
 
 export ANSIBLE_CONFIG="${ROOT_DIR}/ansible.cfg"
 
-cd "${ROOT_DIR}"4
+cd "${ROOT_DIR}"
 
 
 run_playbook() {
